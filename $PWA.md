@@ -125,6 +125,11 @@ await $PWA.message.NEW_SESSION('id123');
 - `$PWA.session.sessionID` - идентификатор сессии. Обновляется после обновления, или перазупуска приложения
 - `$PWA.session.newSession()` - создать новую сессию
 
+```js
+console.log($PWA.session.sessionID);
+$PWA.session.newSession();
+```
+
 ## `$PWA.enabled`
 
 Возвращает true, если поддерживается navigator.serviceWorker.
