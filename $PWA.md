@@ -122,3 +122,9 @@ export const $PWA: {
 ## `$PWA.enabled`
 
 Возвращает true, если поддерживается navigator.serviceWorker.
+
+```js
+if (!$PWA.enabled) {
+  console.warn('ServiceWorker не поддерживается');
+}
+```
