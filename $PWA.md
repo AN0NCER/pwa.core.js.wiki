@@ -106,6 +106,12 @@ await $PWA.message.NEW_SESSION('id123');
 - `"load"` — загрузка PWA
 - `"update"` — обнаружено обновление
 
+```js
+$PWA.events.on('update', () => {
+  console.info('Приложение было обновлено');
+});
+```
+
 ## $PWA.update — работа с новым SW (до активации)
 
 Работает через `BroadcastChannel` и `sessionStorage`.
