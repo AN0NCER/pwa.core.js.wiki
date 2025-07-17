@@ -87,6 +87,12 @@ export const $PWA: {
 
 Автоматически обрабатывает ответ и ошибки.
 
+```js
+await $PWA.message.META();
+await $PWA.message.RECACHE();
+await $PWA.message.NEW_SESSION('id123');
+```
+
 ## `$PWA.events` — система событий
 
 Подписка и вызов событий внутри $PWA.
